@@ -1,9 +1,7 @@
 import cv2
 import os
 from PIL import Image
-image=cv2.imread(r"C:\Users\maxsc\Open CV\images\vidoe images\ghost1.jfif")
-cv2.imshow("image1",image)
-cv2.waitKey(0)
+
 ww=0
 hh=0
 images=[]
@@ -21,6 +19,8 @@ for t in images:
 numi=len(images)
 mw=ww/numi
 mh=hh/numi
+imw=int(mw)
+imh=int(mh)
 for q in images:
     oioi=Image.open(os.path.join(vi,q))
     oioioi=oioi.resize((mw,mh),Image.Resampling.LANCZOS)
@@ -37,7 +37,8 @@ os.chdir(banafanatamasonoiahhhhhh)
 for i in os.listdir("."):
     vidimages.append(i)
 
-createvid=cv2.VideoWriter(vidoe,cv2.VideoWriter_fourcc(*"mp4v"),1,(mw,mh))
+
+createvid=cv2.VideoWriter(vidoe,cv2.VideoWriter_fourcc(*"mp4v"),1,(imw,imh))
 for i in vidimages:
     createvid.write(cv2.imread(os.path.join(banafanatamasonoiahhhhhh,i)))
 
