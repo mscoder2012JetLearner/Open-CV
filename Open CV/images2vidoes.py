@@ -5,7 +5,7 @@ from PIL import Image
 ww=0
 hh=0
 images=[]
-vi=r"C:\Users\maxsc\Open CV\images\vidoe images"
+vi=r"C:\Users\maxsc\Open CV\images\old vid ims"
 os.chdir(vi)
 for i in os.listdir("."):
     if i.endswith((".jfif",".png",".jpg",".jpeg")):
